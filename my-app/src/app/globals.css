@@ -176,6 +176,12 @@
   .token-punct {
     color: var(--chart-2);
   }
+  .token-annotation {
+    color: var(--chart-5);
+  }
+  .token-type {
+    color: var(--chart-3);
+  }
 }
 
 @layer base {

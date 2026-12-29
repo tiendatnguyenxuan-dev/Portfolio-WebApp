@@ -1,25 +1,25 @@
-import { Layout, Server, Layers } from "lucide-react"
+import { GitBranch, ShieldCheck, Layers } from "lucide-react"
 
 export const SERVICES_DATA = {
-    description: "Combining backend engineering depth with financial domain experience to deliver reliable systems.",
+    description: "How I design, build, and collaborate on production backend systems.",
     services: [
         {
-            title: "Backend Development",
-            description: "Designing scalable RESTful APIs, handling complex financial & accounting business logic, and optimizing databases with Java, Spring Boot, MySQL, and MongoDB.",
-            icon: Server,
-            features: ["RESTful APIs", "Database Design", "Clean Architecture"]
-        },
-        {
-            title: "System Integration & Microservices",
-            description: "Building fault-tolerant distributed services and integrating billing, payment, and reconciliation workflows using RabbitMQ, Saga Pattern, and Resilience4j.",
+            title: "Clean Architecture & APIs",
+            description: "Structuring maintainable Java Spring Boot services with clear separation of concerns, predictable RESTful contracts, and Swagger documentation.",
             icon: Layers,
-            features: ["System Integration", "Microservices", "Audit & Reconciliation"]
+            features: ["Clean Architecture", "RESTful API Design", "Swagger / OpenAPI"]
         },
         {
-            title: "Frontend Development",
-            description: "Building responsive admin dashboards and modern web interfaces using React, Next.js, TypeScript, Tailwind CSS, and JSF/PrimeFaces.",
-            icon: Layout,
-            features: ["Responsive Design", "Admin Dashboards", "API Integration"]
+            title: "Financial Integrity & Reliability",
+            description: "Handling payment workflows, settlement reconciliation, transaction validation, and audit logging with fault-tolerant patterns like Idempotency and Resilience4j.",
+            icon: ShieldCheck,
+            features: ["Audit & Reconciliation", "Idempotency & Retry", "Data Consistency"]
+        },
+        {
+            title: "Team Workflow & Delivery",
+            description: "Working effectively in enterprise teams using Git Flow, thorough code reviews, Docker containerization, and GitLab CI/CD pipelines.",
+            icon: GitBranch,
+            features: ["Git Flow & Code Review", "Docker & GitLab CI/CD", "Functional Testing"]
         }
     ]
 }

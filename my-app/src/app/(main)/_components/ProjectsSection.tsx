@@ -78,14 +78,20 @@ export function ProjectsSection() {
                                         </div>
 
                                         <div className="flex items-center gap-4 mt-auto">
-                                            <Link 
-                                                href={project.links.demo} 
-                                                className="flex items-center gap-2 text-sm font-medium hover:text-primary transition-colors"
-                                            >
-                                                <ExternalLink className="size-4" /> Live Demo
-                                            </Link>
+                                            {project.links.demo && project.links.demo !== "#" && (
+                                                <Link 
+                                                    href={project.links.demo} 
+                                                    target="_blank"
+                                                    rel="noopener noreferrer"
+                                                    className="flex items-center gap-2 text-sm font-medium hover:text-primary transition-colors"
+                                                >
+                                                    <ExternalLink className="size-4" /> Live Demo
+                                                </Link>
+                                            )}
                                             <Link 
                                                 href={project.links.github}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
                                                 className="flex items-center gap-2 text-sm font-medium hover:text-primary transition-colors"
                                             >
                                                 <SiGithub className="size-4" /> Code

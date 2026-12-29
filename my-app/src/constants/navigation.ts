@@ -17,7 +17,7 @@ export const NAV_ITEMS = [
     },
     {
         href: "#services",
-        label: "Services"
+        label: "Approach"
     },
     {
         href: "#contact",

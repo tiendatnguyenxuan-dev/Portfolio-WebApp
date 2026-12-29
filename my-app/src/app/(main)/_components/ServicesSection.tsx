@@ -16,7 +16,7 @@ export function ServicesSection() {
                     >
                         <h2 className="font-heading text-3xl font-bold text-foreground flex items-center gap-3 mb-8">
                             <span className="text-primary text-sm font-mono tracking-widest uppercase mb-1">
-                                04. What I Do.
+                                04. Engineering Approach.
                             </span>
                         </h2>
 
@@ -62,7 +62,7 @@ export function ServicesSection() {
                             whileInView={{ opacity: 1, x: 0 }}
                         >
                             <h2 className="font-heading text-5xl md:text-7xl font-bold mb-6">
-                                My <br /> <span className="text-primary">Services.</span>
+                                How I <br /> <span className="text-primary">Work.</span>
                             </h2>
                             <p className="text-muted-foreground text-lg leading-relaxed ml-auto max-w-xs">
                                 {SERVICES_DATA.description}
