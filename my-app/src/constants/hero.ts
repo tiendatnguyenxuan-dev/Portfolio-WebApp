@@ -8,7 +8,7 @@ export const HERO_DATA = {
     bio: {
         greeting: "Hi, I'm",
         name: "Nguyen Xuan Tien Dat",
-        description: "A Full-Stack Developer transforming ideas into high-performance web applications."
+        description: "A Junior Backend Developer (Java) building reliable enterprise financial systems, RESTful APIs, and scalable microservices."
     },
     links: {
         projects: "#projects",
@@ -20,17 +20,18 @@ export const HERO_DATA = {
         variable: "developer",
         data: {
             name: "Nguyen Xuan Tien Dat",
-            role: "Full-Stack Developer",
+            role: "Junior Backend Developer (Java)",
             skills: [
                 "Java",
                 "Spring Boot",
-                "React",
-                "Next.js",
-                "PostgreSQL",
                 "MySQL",
                 "MongoDB",
-                "C#",
-                "NextJS"
+                "RabbitMQ",
+                "Docker",
+                "RESTful APIs",
+                "Microservices",
+                "TypeScript",
+                "React"
             ],
             status: "Available for work"
         }
